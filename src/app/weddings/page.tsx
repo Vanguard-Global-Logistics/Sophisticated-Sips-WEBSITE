@@ -12,9 +12,9 @@ export const metadata = {
 };
 
 const PACKAGES = [
-  { name: "The Signature Bar", guests: "Up to 50 guests", price: "$499", note: "A professional espresso bar with unlimited handcrafted hot and iced drinks, premium syrups and milk choices, plus setup and breakdown." },
-  { name: "The Paris Experience", guests: "Up to 100 guests", price: "$999", note: "Everything in The Signature Bar, plus a live gourmet crepe station made fresh for every guest." },
-  { name: "The Grand Experience", guests: "Up to 200 guests", price: "$1,999", note: "The flagship: a luxury coffee cart, premium décor and floral accents, personalized drink names, and priority staffing." },
+  { name: "The Signature Bar", guests: "Up to 50 guests", price: "$499", note: "A professional espresso bar with unlimited handcrafted hot and iced drinks, premium syrups and milk choices, plus setup and breakdown.", photo: "/gallery/signature-drinks.jpg", photoPosition: "center 46%" },
+  { name: "The Paris Experience", guests: "Up to 100 guests", price: "$999", note: "Everything in The Signature Bar, plus a live gourmet crepe station made fresh for every guest.", photo: "/branding/catering/Catering-Luxury.jpeg", photoPosition: "center 46%" },
+  { name: "The Grand Experience", guests: "Up to 200 guests", price: "$1,999", note: "The flagship: a luxury coffee cart, premium décor and floral accents, personalized drink names, and priority staffing.", photo: "/gallery/02-trailer-event.jpg", photoPosition: "center 50%" },
 ];
 
 export default function Weddings() {
@@ -22,7 +22,7 @@ export default function Weddings() {
     <div className="lux-page">
       <header className="lux-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="lux-hero__media" src="/gallery/hero-trailer.jpg" alt="The Sophisticated Sips mobile espresso trailer set up for an evening event" style={{ objectPosition: "center 54%" }} />
+        <img className="lux-hero__media" src="/gallery/wedding-beach-luxury.jpg" alt="Amy Lavold pouring a latte at the Sophisticated Sips trailer, with a beach wedding ceremony softly visible in the distance" style={{ objectPosition: "center 42%" }} />
         <div className="lux-hero__shade" />
         <div className="lux-hero__content">
           <p className="lux-kicker">Weddings across Tampa Bay</p>
@@ -68,12 +68,16 @@ export default function Weddings() {
           <div className="experience-grid">
             {PACKAGES.map((p) => (
               <article key={p.name} className="experience-card">
+                <div className="experience-card__media">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={p.photo} alt="" style={{ objectPosition: p.photoPosition }} />
+                </div>
                 <div className="experience-card__body">
                   <span className="experience-card__tag">{p.guests}</span>
                   <h3>{p.name}</h3>
                   <strong style={{ color: "#e4bd68", fontFamily: "var(--font-serif)", fontSize: 18 }}>Starting at {p.price}</strong>
                   <p style={{ marginTop: 9 }}>{p.note}</p>
-                  <Link className="btn btn-lux btn-gold" href="/book">Check Your Date</Link>
+                  <Link className="btn btn-lux btn-gold" href="/book" style={{ marginTop: "auto" }}>Check Your Date</Link>
                 </div>
               </article>
             ))}
