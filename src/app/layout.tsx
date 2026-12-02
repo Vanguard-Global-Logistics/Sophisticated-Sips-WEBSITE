@@ -97,6 +97,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <Link href="/catering">Catering</Link>
               <Link href="/weddings">Weddings</Link>
               <Link href="/schools-churches">Schools &amp; Churches</Link>
+              <Link href="/private-catering-churches">Private Catering &amp; Churches</Link>
+              <Link href="/corporate-coffee-catering">Corporate Catering</Link>
               <Link href="/menu">Menu</Link>
               <Link href="/gallery">Gallery</Link>
               <Link href="/about">About</Link>

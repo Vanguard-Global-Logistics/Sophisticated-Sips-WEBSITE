@@ -51,7 +51,7 @@ export default function SchoolsAndChurches() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="lux-hero__media"
-          src="/gallery/claywell-elementary-schools-churches.png"
+          src="/gallery/claywell-elementary-schools-churches.jpg"
           alt="The Sophisticated Sips mobile espresso trailer at Claywell Elementary School, with Amy Lavold waving from the service window"
           style={{ objectPosition: "15% 35%" }}
         />
@@ -92,7 +92,7 @@ export default function SchoolsAndChurches() {
           </p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/gallery/claywell-elementary-schools-churches.png"
+            src="/gallery/claywell-elementary-schools-churches.jpg"
             alt="Amy Lavold waving from the Sophisticated Sips trailer parked outside Claywell Elementary School"
             style={{ width: "100%", maxWidth: 480, borderRadius: 14, marginTop: 24, border: "1px solid rgba(201,164,92,.2)" }}
           />

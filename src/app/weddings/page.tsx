@@ -22,7 +22,7 @@ export default function Weddings() {
     <div className="lux-page">
       <header className="lux-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="lux-hero__media" src="/gallery/hero-trailer.jpg" alt="The Sophisticated Sips mobile espresso trailer set up for an evening event" style={{ objectPosition: "center 54%" }} />
+        <img className="lux-hero__media" src="/gallery/wedding-beach-luxury.jpg" alt="Amy Lavold pouring a latte at the Sophisticated Sips trailer, with a beach wedding ceremony softly visible in the distance" style={{ objectPosition: "center 42%" }} />
         <div className="lux-hero__shade" />
         <div className="lux-hero__content">
           <p className="lux-kicker">Weddings across Tampa Bay</p>
