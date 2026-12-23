@@ -1,4 +1,6 @@
 import Link from "next/link";
+import JsonLd from "@/components/public/JsonLd";
+import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 
 const TITLE = "Mobile Espresso Bar for Weddings | Tampa Bay";
 const DESC =
@@ -17,9 +19,31 @@ const PACKAGES = [
   { name: "The Grand Experience", guests: "Up to 200 guests", price: "$1,999", note: "The flagship: a luxury coffee cart, premium décor and floral accents, personalized drink names, and priority staffing.", photo: "/gallery/02-trailer-event.jpg", photoPosition: "center 50%" },
 ];
 
+const FAQS = [
+  {
+    q: "Do you provide a mobile espresso bar for Tampa Bay weddings?",
+    a: "Yes. Sophisticated Sips brings a staffed espresso bar to wedding venues in New Port Richey, Tampa, Clearwater, St. Petersburg, Wesley Chapel, Trinity, and across Tampa Bay.",
+  },
+  {
+    q: "Can wedding guests order iced coffee?",
+    a: "Yes. Wedding coffee catering includes iced coffee catering with Shaken Espresso, Iced Latte, Iced Macchiato, and iced signature lattes.",
+  },
+  {
+    q: "What do wedding coffee packages cost?",
+    a: "The Signature Bar starts at $499, the Paris Experience starts at $999 with a crepe station, and the Grand Experience starts at $1,999. Amy confirms the quote from your date, venue, and guest count.",
+  },
+];
+
 export default function Weddings() {
   return (
     <div className="lux-page">
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Weddings", path: "/weddings" }])} />
+      <JsonLd data={faqJsonLd(FAQS)} />
+      <JsonLd data={serviceJsonLd({
+        name: "Wedding mobile espresso bar",
+        description: DESC,
+        path: "/weddings",
+      })} />
       <header className="lux-hero">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img className="lux-hero__media" src="/gallery/wedding-beach-luxury.jpg" alt="Amy Lavold pouring a latte at the Sophisticated Sips trailer, with a beach wedding ceremony softly visible in the distance" style={{ objectPosition: "center 42%" }} />
@@ -99,6 +123,12 @@ export default function Weddings() {
             Tell us your date, venue, and guest count and Amy will reply personally with a custom quote.
             Have questions first? See the <Link href="/faq" style={{ color: "#edcc83" }}>frequently asked questions</Link>.
           </p>
+          {FAQS.map((faq) => (
+            <div key={faq.q} style={{ marginTop: 18 }}>
+              <h3 style={{ color: "#edcc83", fontSize: 22, margin: "0 0 8px" }}>{faq.q}</h3>
+              <p>{faq.a}</p>
+            </div>
+          ))}
           <div className="lux-actions">
             <Link href="/book" className="btn btn-lux btn-gold">Request a Quote</Link>
           </div>
