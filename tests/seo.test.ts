@@ -65,6 +65,10 @@ describe("LLM and local landing coverage", () => {
     expect(text).toContain("Grand Experience — $1,999");
     expect(text).toContain("Iced coffee catering");
     expect(text).toContain("Biscoff Latte");
+    expect(text).toContain("Lavender Honey Latte");
+    expect(text).toContain("specialty-latte-bar");
+    expect(text).toContain("Specialty latte bar");
+    expect(text).toContain("Pasco County");
     expect(text).not.toMatch(/peppermint mocha|gingerbread latte/i);
   });
 
@@ -78,6 +82,7 @@ describe("LLM and local landing coverage", () => {
     expect(PUBLIC_PATHS).toEqual(expect.arrayContaining([
       "/pricing",
       "/iced-coffee-catering",
+      "/specialty-latte-bar",
       "/locations/tampa",
       "/locations/clearwater",
       "/locations/st-petersburg",

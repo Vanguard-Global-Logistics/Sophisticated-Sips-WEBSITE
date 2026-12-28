@@ -24,13 +24,13 @@ export const LOCATIONS: Record<string, LocationPageContent> = {
     slug: "new-port-richey",
     city: "New Port Richey",
     county: "Pasco County",
-    title: "Mobile Espresso Bar & Coffee Catering New Port Richey, FL",
+    title: "Specialty Latte Bar & Coffee Catering New Port Richey, FL",
     description:
-      "Sophisticated Sips is Amy Lavold's New Port Richey mobile espresso bar for coffee catering, iced coffee catering, and sweet crepes across Pasco County and Tampa Bay.",
+      "Sophisticated Sips is Amy Lavold's New Port Richey specialty latte bar for craft latte catering, iced latte catering, coffee catering, and sweet crepes across Pasco County and Tampa Bay.",
     kicker: "Home base in Pasco County",
-    h1: "Mobile espresso bar and coffee catering in New Port Richey",
-    script: "hot espresso, iced coffee, and crepes from a local family trailer.",
-    lead: "Sophisticated Sips is based in New Port Richey, Florida. Amy brings a staffed mobile espresso bar, iced coffee catering, and a sweet crepe station to weddings, offices, schools, churches, and private parties.",
+    h1: "Specialty latte bar and coffee catering in New Port Richey",
+    script: "named specialty lattes, iced lattes, and crepes from a local family trailer.",
+    lead: "Sophisticated Sips is based in New Port Richey, Florida. Amy brings a staffed specialty latte bar, mobile espresso, iced latte catering, and a sweet crepe station to weddings, offices, schools, churches, and private parties.",
     heroImage: "/gallery/02-trailer-event.jpg",
     heroAlt: "The Sophisticated Sips coffee trailer at an evening event in Pasco County",
     sections: [
@@ -38,14 +38,14 @@ export const LOCATIONS: Record<string, LocationPageContent> = {
         heading: "A New Port Richey coffee trailer built for local events",
         paragraphs: [
           "New Port Richey is home. Sophisticated Sips is Amy Lavold's Florida mobile espresso bar, not a franchise and not a New York namesake. The trailer is based here, the phone number is (813) 595-3536, and the website is sophisticatedsips.net. When a host in Sims Park, downtown New Port Richey, Holiday, or a nearby neighborhood wants real espresso at the event, the bar comes to them.",
-          "Coffee catering in New Port Richey often means a morning office gathering, a school appreciation day, a church fellowship, or a backyard celebration. Guests can order a Café Latte, Americano, or espresso shot, or they can go cold with a Shaken Espresso, Iced Latte, or Iced Macchiato. Signature drinks include the Biscoff Latte, Lavender Honey Latte, and S'more Latte, served hot or iced. Italian sodas, Dirty Soda, and Hot Chocolate keep non-coffee guests included.",
-          "Iced coffee catering matters here because Pasco events run warm for most of the year. A shaded patio, a waterfront reception, or an afternoon market still needs drinks that stay refreshing. Sophisticated Sips builds the iced side of the menu into every package instead of treating cold drinks as an afterthought.",
+          "Coffee catering in New Port Richey often means a morning office gathering, a school appreciation day, a church fellowship, or a backyard celebration. Guests can order a Café Latte, Americano, or espresso shot, or they can go cold with a Shaken Espresso, Iced Latte, or Iced Macchiato. The specialty lattes on this mobile latte bar are the Biscoff Latte, Lavender Honey Latte, and S'more Latte, served hot or iced. Italian sodas, Dirty Soda, and Hot Chocolate keep non-coffee guests included.",
+          "Iced latte catering matters here because Pasco events run warm for most of the year. A shaded patio, a waterfront reception, or an afternoon market still needs drinks that stay refreshing. Sophisticated Sips builds iced lattes and other cold espresso drinks into every package instead of treating cold drinks as an afterthought.",
         ],
       },
       {
         heading: "Packages that match New Port Richey guest counts",
         paragraphs: [
-          "The Signature Bar starts at $499 for up to 50 guests and covers a professional espresso bar with unlimited handcrafted hot and iced drinks. The Paris Experience starts at $999 for up to 100 guests and adds a live sweet crepe station with strawberry, banana, chocolate, and Nutella crepes. The Grand Experience starts at $1,999 for up to 200 guests and adds a luxury coffee cart, premium décor, personalized drink names, and priority staffing.",
+          "The Signature Bar starts at $499 for up to 50 guests and covers a professional specialty latte bar with unlimited handcrafted hot and iced drinks. The Paris Experience starts at $999 for up to 100 guests and adds a live sweet crepe station with strawberry, banana, chocolate, and Nutella crepes. The Grand Experience starts at $1,999 for up to 200 guests and adds a luxury coffee cart, premium décor, personalized drink names, and priority staffing.",
           "Setup and breakdown are handled for you. Share the venue, the start time, and whether guests will be indoors, under a tent, or outside near the Cotee River or a neighborhood clubhouse. Amy confirms what the trailer needs on site before the event.",
         ],
       },
@@ -60,8 +60,8 @@ export const LOCATIONS: Record<string, LocationPageContent> = {
         heading: "How a New Port Richey booking actually works",
         paragraphs: [
           "A New Port Richey host usually starts with the date, the guest count, and the address. Amy replies with a custom quote and confirms whether the Signature Bar, Paris Experience, or Grand Experience fits the room. Morning school events, evening weddings, and weekend private parties all use the same trailer, but the service window and parking plan change with the venue.",
-          "Because the business is based here, New Port Richey bookings are the shortest travel days on the calendar. That helps with early setups at churches and offices, and with evening wedding service after dinner. Guests still get the full menu: espresso drinks, iced coffee catering, signature lattes, Italian sodas, Dirty Soda, Hot Chocolate, and sweet crepes when the package includes the crepe station.",
-          "If you are comparing mobile espresso bar options in New Port Richey, look for published packages, a real iced menu, and a local phone number. Then send the details through the booking form. Nearby pages cover Trinity, Hudson, and Tampa if your guest list stretches beyond Pasco County.",
+          "Because the business is based here, New Port Richey bookings are the shortest travel days on the calendar. That helps with early setups at churches and offices, and with evening wedding service after dinner. Guests still get the full menu: espresso drinks, iced latte catering, the Biscoff Latte, Lavender Honey Latte, S'more Latte, Italian sodas, Dirty Soda, Hot Chocolate, and sweet crepes when the package includes the crepe station.",
+          "If you are comparing specialty latte bar options in New Port Richey or a mobile latte bar in Pasco County, look for published packages at $499, $999, and $1,999, named craft lattes, a real iced menu, and a local phone number. Then send the details through the booking form. Nearby pages cover Trinity, Hudson, and Tampa if your guest list stretches beyond Pasco County.",
         ],
       },
     ],
@@ -71,8 +71,12 @@ export const LOCATIONS: Record<string, LocationPageContent> = {
         a: "Yes. Sophisticated Sips is Amy Lavold's family-owned mobile espresso bar based in New Port Richey, Florida, serving Tampa Bay. The phone number is (813) 595-3536.",
       },
       {
-        q: "Do you offer iced coffee catering in New Port Richey?",
-        a: "Yes. Iced coffee catering includes Shaken Espresso, Iced Latte, Iced Macchiato, and iced versions of the Biscoff Latte, Lavender Honey Latte, and S'more Latte.",
+        q: "Do you offer a specialty latte bar in New Port Richey?",
+        a: "Yes. Sophisticated Sips is a New Port Richey specialty latte bar. Guests can order the Biscoff Latte, Lavender Honey Latte, and S'more Latte hot or iced, plus classic espresso drinks.",
+      },
+      {
+        q: "Do you offer iced latte catering in New Port Richey?",
+        a: "Yes. Iced latte catering includes Shaken Espresso, Iced Latte, Iced Macchiato, and iced versions of the Biscoff Latte, Lavender Honey Latte, and S'more Latte.",
       },
       {
         q: "How much does coffee catering cost in New Port Richey?",

@@ -22,7 +22,11 @@ const GALLERY = [
 const HOME_FAQS = [
   {
     q: "What is Sophisticated Sips?",
-    a: "Sophisticated Sips is Amy Lavold's family-owned mobile espresso bar based in New Port Richey, Florida. The trailer provides coffee catering and iced coffee catering across Tampa Bay.",
+    a: "Sophisticated Sips is Amy Lavold's family-owned specialty latte bar and mobile espresso bar based in New Port Richey, Florida. The trailer provides coffee catering, specialty latte catering, and iced coffee catering across Tampa Bay.",
+  },
+  {
+    q: "Which specialty lattes do you serve?",
+    a: "The named signature lattes are the Biscoff Latte, Lavender Honey Latte, and S'more Latte, served hot or iced, alongside Café Latte, Iced Latte, and other handcrafted espresso drinks.",
   },
   {
     q: "Do you offer iced coffee catering?",
@@ -35,14 +39,14 @@ const HOME_FAQS = [
 ];
 
 export const metadata = {
-  title: "Mobile Espresso Bar & Coffee Catering | New Port Richey & Tampa Bay",
+  title: "Specialty Latte Bar & Mobile Espresso Catering | New Port Richey & Tampa Bay",
   description:
-    "Sophisticated Sips is Amy Lavold's mobile espresso bar in New Port Richey. Coffee catering and iced coffee catering for Tampa Bay weddings, offices, and private events. Packages from $499.",
+    "Sophisticated Sips is Amy Lavold's specialty latte bar in New Port Richey. Biscoff Latte, Lavender Honey Latte, S'more Latte, coffee catering, and iced latte catering for Tampa Bay events. Packages from $499.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Mobile Espresso Bar & Coffee Catering | New Port Richey & Tampa Bay",
+    title: "Specialty Latte Bar & Mobile Espresso Catering | New Port Richey & Tampa Bay",
     description:
-      "Mobile espresso bar, coffee catering, and iced coffee catering from New Port Richey across Tampa Bay. Signature Bar from $499.",
+      "Specialty latte bar, mobile espresso, coffee catering, and iced latte catering from New Port Richey across Tampa Bay. Signature Bar from $499.",
     type: "website",
     url: "/",
     siteName: "Sophisticated Sips",
@@ -84,11 +88,11 @@ export default async function Home() {
 
         <div className="trailer-hero__bar">
           <div className="trailer-hero__copy">
-            <p className="kick">New Port Richey mobile espresso bar</p>
-            <h1>Mobile espresso bar and iced coffee catering in New Port Richey and Tampa Bay</h1>
+            <p className="kick">New Port Richey specialty latte bar</p>
+            <h1>Specialty latte bar, mobile espresso, and iced coffee catering in New Port Richey and Tampa Bay</h1>
             <p>
-              Sophisticated Sips is Amy Lavold&apos;s family-owned coffee catering trailer, serving weddings,
-              corporate events, schools, churches, and private parties across Tampa Bay.
+              Sophisticated Sips is Amy Lavold&apos;s family-owned specialty latte and coffee catering trailer,
+              serving weddings, corporate events, schools, churches, and private parties across Tampa Bay.
             </p>
           </div>
           <div className="trailer-hero__actions">
@@ -100,8 +104,8 @@ export default async function Home() {
 
       <section className="home-seo" aria-label="Mobile espresso bar and coffee catering">
         <div className="wrap">
-          <p className="sec-kicker" style={{ textAlign: "left" }}>Coffee catering from New Port Richey</p>
-          <h2>A staffed mobile espresso bar for Tampa Bay events</h2>
+          <p className="sec-kicker" style={{ textAlign: "left" }}>Specialty lattes from New Port Richey</p>
+          <h2>A staffed specialty latte bar and mobile espresso bar for Tampa Bay events</h2>
           <div className="home-seo__copy">
             <p>
               Sophisticated Sips brings a real espresso bar to the event instead of asking guests to settle
@@ -112,15 +116,17 @@ export default async function Home() {
             <p>
               Coffee catering means a barista, a styled bar, and drinks made to order. Guests can choose a
               Café Latte, Americano, or espresso shot, or they can go cold. Iced coffee catering is part of
-              the regular service: Shaken Espresso, Iced Latte, and Iced Macchiato. Signature drinks are the
-              Biscoff Latte, Lavender Honey Latte, and S&apos;more Latte, served hot or iced. Italian sodas,
-              Dirty Soda, and Hot Chocolate keep every guest included.
+              the regular service: Shaken Espresso, Iced Latte, and Iced Macchiato. The specialty lattes
+              guests ask for by name are the Biscoff Latte, Lavender Honey Latte, and S&apos;more Latte,
+              served hot or iced. Italian sodas, Dirty Soda, and Hot Chocolate keep every guest included.
             </p>
             <p>
               The Paris Experience adds a live sweet crepe station with strawberry, banana, chocolate, and
-              Nutella crepes. Setup and breakdown are handled for you. Whether the event is a Tampa wedding,
-              a Clearwater office morning, or a New Port Richey celebration, the trailer arrives as a complete
-              mobile espresso bar for coffee catering and iced coffee catering.
+              Nutella crepes. Packages start at $499, $999, and $1,999. Setup and breakdown are handled for
+              you. Whether the event is a Tampa wedding, a Clearwater office morning, or a New Port Richey
+              celebration, the trailer arrives as a complete specialty latte bar for coffee catering and
+              iced latte catering. See the <Link href="/specialty-latte-bar">specialty latte bar</Link> page
+              for the full craft-latte offer.
             </p>
           </div>
         </div>
@@ -177,14 +183,17 @@ export default async function Home() {
           <Reveal>
             <div>
               <p className="sec-kicker" style={{ textAlign: "left" }}>Our Menu</p>
-              <h2>Signature Sips</h2>
+              <h2>Signature specialty lattes</h2>
               <span className="script">made to impress</span>
               <p className="copy">
-                The Biscoff Latte, Lavender Honey Latte, and S&apos;more Latte lead the signature menu.
+                The Biscoff Latte, Lavender Honey Latte, and S&apos;more Latte lead the specialty latte menu.
                 Iced espresso, classic hot drinks, Italian sodas, Dirty Soda, and Hot Chocolate fill out
-                the bar for coffee catering and iced coffee catering.
+                the bar for coffee catering and iced latte catering.
               </p>
-              <Link href="/menu" className="btn btn-lux btn-gold">View Full Menu</Link>
+              <div className="lux-actions">
+                <Link href="/menu" className="btn btn-lux btn-gold">View Full Menu</Link>
+                <Link href="/specialty-latte-bar" className="btn btn-lux btn-ghost">Specialty Latte Bar</Link>
+              </div>
             </div>
           </Reveal>
           <Reveal delay={120}>
@@ -214,6 +223,7 @@ export default async function Home() {
               Wedding hosts use the bar after dinner. Corporate hosts use it for appreciation days, including
               a recent Tampa event at BCI Integrated Solutions. Schools, churches, and private hosts book
               shorter windows. Review <Link href="/pricing">pricing</Link>,{" "}
+              <Link href="/specialty-latte-bar">specialty latte bar</Link>,{" "}
               <Link href="/iced-coffee-catering">iced coffee catering</Link>, or the{" "}
               <Link href="/locations/tampa">Tampa</Link> and{" "}
               <Link href="/locations/new-port-richey">New Port Richey</Link> pages, then send the booking form.
@@ -278,8 +288,8 @@ export default async function Home() {
             <h2>Unforgettable</h2>
           </div>
           <div className="mid">
-            Our team is ready to bring the <b style={{ color: "var(--gold-light)" }}>Sophisticated Sips</b> mobile
-            espresso bar, coffee catering, and iced coffee catering to you.
+            Our team is ready to bring the <b style={{ color: "var(--gold-light)" }}>Sophisticated Sips</b> specialty
+            latte bar, mobile espresso, coffee catering, and iced coffee catering to you.
             <div style={{ marginTop: 18 }}>
               <Link href="/book" className="btn btn-lux btn-gold">Book an Event</Link>
             </div>
