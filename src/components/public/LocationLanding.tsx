@@ -89,7 +89,8 @@ export default function LocationLanding({ page }: { page: LocationPageContent })
             </div>
           ))}
           <p>
-            Also see <Link href="/iced-coffee-catering" style={{ color: "#edcc83" }}>iced coffee catering</Link>,{" "}
+            Also see the <Link href="/specialty-latte-bar" style={{ color: "#edcc83" }}>specialty latte bar</Link>,{" "}
+            <Link href="/iced-coffee-catering" style={{ color: "#edcc83" }}>iced coffee catering</Link>,{" "}
             <Link href="/menu" style={{ color: "#edcc83" }}>the full menu</Link>, and{" "}
             <Link href="/pricing" style={{ color: "#edcc83" }}>package pricing</Link>.
           </p>

@@ -21,13 +21,13 @@ const SITE = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: "Mobile Espresso Bar & Coffee Catering | New Port Richey & Tampa Bay",
+  title: "Specialty Latte Bar & Mobile Espresso Catering | New Port Richey & Tampa Bay",
   description:
-    "Sophisticated Sips is Amy Lavold's mobile espresso bar in New Port Richey. Coffee catering and iced coffee catering for Tampa Bay weddings, offices, and private events. Packages from $499.",
+    "Sophisticated Sips is Amy Lavold's specialty latte bar in New Port Richey. Biscoff Latte, Lavender Honey Latte, S'more Latte, coffee catering, and iced latte catering for Tampa Bay events. Packages from $499.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Mobile Espresso Bar & Coffee Catering | New Port Richey & Tampa Bay",
-    description: "Mobile espresso bar, coffee catering, and iced coffee catering from New Port Richey across Tampa Bay.",
+    title: "Specialty Latte Bar & Mobile Espresso Catering | New Port Richey & Tampa Bay",
+    description: "Specialty latte bar, mobile espresso, coffee catering, and iced latte catering from New Port Richey across Tampa Bay.",
     type: "website",
     url: SITE,
     siteName: "Sophisticated Sips",
@@ -94,12 +94,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <div className="lux-footer__brand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/photos/sophisticated-sips-ornate-wordmark.svg" alt="Sophisticated Sips" />
-              <span>Mobile espresso bar, coffee catering &amp; iced coffee catering across Tampa Bay</span>
+              <span>Specialty latte bar, mobile espresso, coffee catering &amp; iced coffee catering across Tampa Bay</span>
             </div>
             <div className="lux-footer__links" aria-label="Footer navigation">
               <Link href="/catering">Catering</Link>
               <Link href="/pricing">Pricing</Link>
               <Link href="/iced-coffee-catering">Iced Coffee Catering</Link>
+              <Link href="/specialty-latte-bar">Specialty Latte Bar</Link>
               <Link href="/weddings">Weddings</Link>
               <Link href="/schools-churches">Schools &amp; Churches</Link>
               <Link href="/private-catering-churches">Private Catering &amp; Churches</Link>

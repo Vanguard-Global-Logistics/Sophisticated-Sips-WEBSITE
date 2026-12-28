@@ -1077,3 +1077,9 @@ a,button{font-family:inherit}
 .home-seo__packages p{color:#ded2c1;line-height:1.65;font-size:14.5px}
 .lux-hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.02}
 @media(max-width:860px){.home-seo__packages{grid-template-columns:1fr}}
+
+.menu-page__seo{margin-top:42px;max-width:860px;color:#d5c8b7;line-height:1.75}
+.menu-page__seo h2{font-family:var(--font-serif),serif;font-weight:450;font-size:clamp(28px,4vw,42px);
+  color:#fff8ec;margin:8px 0 14px;line-height:1.1}
+.menu-page__seo p+p{margin-top:14px}
+.menu-page__seo a{color:var(--gold-light)}

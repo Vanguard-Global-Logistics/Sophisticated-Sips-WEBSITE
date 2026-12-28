@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import Logo from "@/components/public/Logo";
 
 const LINKS = [
-  ["Home", "/"], ["Catering", "/catering"], ["Pricing", "/pricing"], ["Menu", "/menu"],
+  ["Home", "/"], ["Catering", "/catering"], ["Pricing", "/pricing"], ["Menu", "/menu"], ["Latte Bar", "/specialty-latte-bar"],
   ["Gallery", "/gallery"], ["About", "/about"], ["Contact", "/contact"],
 ] as const;
 

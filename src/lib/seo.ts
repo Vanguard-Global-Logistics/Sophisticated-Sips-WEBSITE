@@ -136,6 +136,7 @@ export const PUBLIC_PATHS = [
   "/catering",
   "/pricing",
   "/iced-coffee-catering",
+  "/specialty-latte-bar",
   "/menu",
   "/gallery",
   "/about",
