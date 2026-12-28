@@ -2,9 +2,10 @@
 import Link from "next/link";
 import { useState } from "react";
 import { CANCELLATION_POLICY_URL } from "@/lib/policies/cancellation";
+import { BOOKING_PACKAGES } from "@/lib/seo";
 
 const EVENT_TYPES = ["Corporate event","Employee appreciation","School event","Church event","Wedding","Private party","Sporting event","Holiday party","Vendor fair","Grand opening","Real estate event","Other"];
-const PACKAGES = ["Not sure yet","The Espresso Hour","The Golden Event","Corporate Perk"];
+const PACKAGES = BOOKING_PACKAGES;
 
 export default function BookingForm() {
   const [done, setDone] = useState(false);
@@ -73,8 +74,8 @@ export default function BookingForm() {
         <div className="field"><label htmlFor="bf-package-interest">Package interest</label><select id="bf-package-interest" value={f.package_interest} onChange={set("package_interest")}>{PACKAGES.map((p) => <option key={p}>{p}</option>)}</select></div>
       </div>
       <div className="field"><label htmlFor="bf-event-location">Event location</label><input id="bf-event-location" value={f.location} onChange={set("location")} placeholder="Venue or address" /></div>
-      <div className="field"><label htmlFor="bf-drink-preferences">Drink preferences</label><input id="bf-drink-preferences" value={f.drink_preferences} onChange={set("drink_preferences")} placeholder="e.g. iced lattes, Golden Pulse bar, kid-friendly options" /></div>
-      <div className="field"><label htmlFor="bf-dessert-crepe-add-ons">Dessert / crepe add-ons</label><input id="bf-dessert-crepe-add-ons" value={f.addons} onChange={set("addons")} placeholder="e.g. crepe station, cheesecake display" /></div>
+      <div className="field"><label htmlFor="bf-drink-preferences">Drink preferences</label><input id="bf-drink-preferences" value={f.drink_preferences} onChange={set("drink_preferences")} placeholder="e.g. iced lattes, Biscoff Latte, Dirty Soda" /></div>
+      <div className="field"><label htmlFor="bf-dessert-crepe-add-ons">Dessert / crepe add-ons</label><input id="bf-dessert-crepe-add-ons" value={f.addons} onChange={set("addons")} placeholder="e.g. crepe station, Nutella or strawberry crepes" /></div>
       <div className="field"><label htmlFor="bf-notes">Notes</label><textarea id="bf-notes" rows={3} value={f.notes} onChange={set("notes")} placeholder="Anything else we should know?" /></div>
       <label
         htmlFor="bf-policy"

@@ -7,6 +7,8 @@ import Concierge from "@/components/ai/Concierge";
 import KaiIntro from "@/components/ai/KaiIntro";
 import Link from "next/link";
 import { supabaseAdmin } from "@/lib/database/supabase-server";
+import JsonLd from "@/components/public/JsonLd";
+import { LOCATION_LINKS, businessJsonLd } from "@/lib/seo";
 
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-serif", display: "swap" });
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
@@ -19,13 +21,13 @@ const SITE = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: "Mobile Espresso Bar & Coffee Trailer | New Port Richey, FL",
+  title: "Mobile Espresso Bar & Coffee Catering | New Port Richey & Tampa Bay",
   description:
-    "Sophisticated Sips is a family-owned mobile espresso trailer in New Port Richey serving weddings, corporate events and parties across Pasco and Tampa Bay. Request a quote.",
+    "Sophisticated Sips is Amy Lavold's mobile espresso bar in New Port Richey. Coffee catering and iced coffee catering for Tampa Bay weddings, offices, and private events. Packages from $499.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Mobile Espresso Bar & Coffee Trailer | New Port Richey, FL",
-    description: "Family-owned mobile espresso trailer serving weddings, corporate events and parties across Pasco and Tampa Bay.",
+    title: "Mobile Espresso Bar & Coffee Catering | New Port Richey & Tampa Bay",
+    description: "Mobile espresso bar, coffee catering, and iced coffee catering from New Port Richey across Tampa Bay.",
     type: "website",
     url: SITE,
     siteName: "Sophisticated Sips",
@@ -83,6 +85,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             ⚠ STAGING MODE — test site. No real payments, no real customer emails.
           </div>
         )}
+        <JsonLd data={businessJsonLd()} />
         <a href="#main" className="skip-link">Skip to content</a>
         <Nav />
         <main id="main">{children}</main>
@@ -91,10 +94,12 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <div className="lux-footer__brand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/photos/sophisticated-sips-ornate-wordmark.svg" alt="Sophisticated Sips" />
-              <span>Mobile espresso &amp; crepe experiences across Tampa Bay</span>
+              <span>Mobile espresso bar, coffee catering &amp; iced coffee catering across Tampa Bay</span>
             </div>
             <div className="lux-footer__links" aria-label="Footer navigation">
               <Link href="/catering">Catering</Link>
+              <Link href="/pricing">Pricing</Link>
+              <Link href="/iced-coffee-catering">Iced Coffee Catering</Link>
               <Link href="/weddings">Weddings</Link>
               <Link href="/schools-churches">Schools &amp; Churches</Link>
               <Link href="/private-catering-churches">Private Catering &amp; Churches</Link>
@@ -106,9 +111,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <Link href="/checklist">Free Checklist</Link>
               <Link href="/contact">Contact</Link>
               <Link href="/policies">Policies</Link>
-              <Link href="/locations/new-port-richey">New Port Richey</Link>
-              <Link href="/locations/zephyrhills">Zephyrhills</Link>
-              <Link href="/locations/hudson">Hudson</Link>
+              {LOCATION_LINKS.map((link) => (
+                <Link key={link.href} href={link.href}>{link.label}</Link>
+              ))}
+              <a href="https://www.facebook.com/sophisticatedsipsfl/">Facebook</a>
+              <a href="https://www.yelp.com/biz/sophisticated-sips-new-port-richey">Yelp</a>
             </div>
             <div className="lux-footer__book">
               <span className="lux-script">Let&apos;s make it unforgettable.</span>
